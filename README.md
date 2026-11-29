@@ -38,7 +38,7 @@ La page 2 repère les équipes qui obtiennent moins de points que leur xG ne le 
 | `1_Presentation` | Support de la soutenance (.pptx et .pdf) |
 | `2_Analyse_Python` | Notebook, données brutes et nettoyées (CSV), graphiques (PNG) |
 | `3_Dashboard_Power_BI` | Tableau de bord (.pbix), données Excel, thème (.json), captures |
-| `4_Documents` | Rapport écrit et script de la présentation orale (PDF) |
+| `4_Documents` | Rapport écrit (PDF) |
 
 ## Outils
 
